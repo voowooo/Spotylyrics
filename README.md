@@ -4,6 +4,10 @@
 
 SpotiLyrics follows whatever is playing in the Spotify desktop app and shows its lyrics in time with the music, over a slowly moving background made from the album art.
 
+<p align="center">
+  <img src="./assets/demo.gif" width="700">
+</p>
+
 ## Features
 
 - Fullscreen lyrics with the current line in focus and nearby lines scaled down and blurred
